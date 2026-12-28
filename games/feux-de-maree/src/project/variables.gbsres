@@ -1,0 +1,26 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "0",
+      "name": "Feux trouvés",
+      "symbol": "var_feux_trouves"
+    },
+    {
+      "id": "1",
+      "name": "Feu du nord",
+      "symbol": "var_feu_du_nord"
+    },
+    {
+      "id": "2",
+      "name": "Feu de l’ouest",
+      "symbol": "var_feu_de_l_ouest"
+    },
+    {
+      "id": "3",
+      "name": "Feu de l’est",
+      "symbol": "var_feu_de_l_est"
+    }
+  ],
+  "constants": []
+}

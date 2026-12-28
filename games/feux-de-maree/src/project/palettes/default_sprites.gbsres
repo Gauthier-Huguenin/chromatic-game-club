@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "default-sprite",
+  "name": "Gardien et feux",
+  "colors": [
+    "FFF4BA",
+    "FFF4BA",
+    "F8BD58",
+    "4A222D"
+  ],
+  "defaultName": "Default Sprites",
+  "defaultColors": [
+    "F8F0E0",
+    "D88078",
+    "B05010",
+    "000000"
+  ]
+}

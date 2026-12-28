@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "ef7c6e6c-f811-5d7d-8f6b-d2d843085bdb",
+  "name": "etincelle",
+  "symbol": "sprite_etincelle",
+  "states": [
+    {
+      "id": "19d71ab9-8431-5f42-926c-06289961b608",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "e14f96d9-a763-5805-a6e5-a80fcb7656b6",
+          "frames": [
+            {
+              "id": "5881ab6d-035a-5d72-b369-cd0a28c3d0cd",
+              "tiles": [
+                {
+                  "id": "3431231d-476c-5772-be41-d3f1cbe6405e",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "d7dc03af-cd51-5d7c-b0c9-8a35ef6db36c",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1b5a56ba-9833-54e5-a6c0-11b01b72bc4a",
+          "frames": [
+            {
+              "id": "8214af05-f6b8-5cee-b53c-87fe3fab8aa4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4f6f519e-a26c-5a74-b35f-0a72dae4b4fa",
+          "frames": [
+            {
+              "id": "d1e07758-fff2-55bb-ab99-4ec9fa508aa8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d7b91ce5-7f2a-5612-8aa8-f3cc4e8bbd25",
+          "frames": [
+            {
+              "id": "ea954f1a-9768-52e5-b2c2-17f9eb2bf3b3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "318b3928-312c-52c2-b647-be7895abe7d7",
+          "frames": [
+            {
+              "id": "e3317fda-e5a5-5231-a546-85c04c353817",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9d18475d-651a-5d88-a305-7d97de4eefc4",
+          "frames": [
+            {
+              "id": "2f6451d3-8067-5a72-960e-71a9d2fb5d97",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c96f445b-65e9-546e-a8fb-0edab1e73f13",
+          "frames": [
+            {
+              "id": "bfbe671e-4a69-5b8d-81a5-46c6f8bb4ffd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aaf787e3-784b-5993-8676-51b44eb8664a",
+          "frames": [
+            {
+              "id": "08270e88-16db-5790-b865-2fc4207acd15",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 8,
+  "boundsHeight": 8,
+  "animSpeed": 15,
+  "filename": "etincelle.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "82774e4d8f30a16cd3480bb652bb62ab0913711b"
+}
