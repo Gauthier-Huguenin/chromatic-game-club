@@ -1,4 +1,4 @@
-name: Vérification des jeux
+name: Game checks
 on:
   pull_request:
   push:
@@ -7,7 +7,33 @@ permissions:
   contents: read
 jobs:
   check:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - run: python3 scripts/check_games.py
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/cache/restore@v4
+        id: compiler
+        with:
+          path: ~/gb-studio
+          key: compiler-${{ hashFiles('scripts/build_games.sh') }}
+      - if: steps.compiler.outputs.cache-hit != 'true'
+        run: scripts/build_games.sh setup ~/gb-studio
+      # Saved before any game is built, so a game cannot alter the cached compiler.
+      - if: steps.compiler.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/gb-studio
+          key: compiler-${{ hashFiles('scripts/build_games.sh') }}
+      - run: scripts/build_games.sh build ~/gb-studio

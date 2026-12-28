@@ -1,23 +1,33 @@
 # Chromatic Game Club
 
-**Un club lancé par [Le PLOUTOS](https://x.com/leploutos) et [Thomas Donadei](https://x.com/tdonadei).**
+**A club started by [Le PLOUTOS](https://x.com/leploutos) and [Thomas Donadei](https://x.com/tdonadei).**
 
-On code des jeux avec Codex pour la ModRetro Chromatic, et on se les passe. Un seul dépôt, un dossier par jeu.
+We build games with Codex for the ModRetro Chromatic and share them. One repository, one folder per game.
 
-## Les jeux
+## Games
 
-| Jeu | Auteur | Description |
+| Game | Author | Description |
 |---|---|---|
-| Bientôt le premier | | |
+| [Tide Lights (*Feux de marée*)](games/feux-de-maree/) | [Le PLOUTOS](https://x.com/leploutos) | Find three lights on the docks to relight the lighthouse. In French. |
 
-## Jouer
+## Play
 
-1. Ouvre le dossier d'un jeu dans [`games/`](games/).
-2. Télécharge le fichier `.gbc` ou `.gb`.
-3. Mets-le sur ta cartouche programmable en suivant la notice du jeu.
+1. Open a game folder in [`games/`](games/).
+2. Download the `.gbc` or `.gb` file.
+3. Put it on your programmable cartridge and follow the game's notes.
 
-## Proposer un jeu
+## Add your game
 
-Lis le [guide de contribution](CONTRIBUTING.md), puis ouvre une PR. Débutants bienvenus.
+```sh
+python3 scripts/new_game.py my-game --author "Your name"
+```
 
-*Projet communautaire, sans lien officiel avec OpenAI ni ModRetro.*
+Read the [contributing guide](CONTRIBUTING.md), then open a pull request. Beginners welcome.
+
+Games can be in any language. Please write their notes in English.
+
+## License
+
+The club's tools and templates are [MIT licensed](LICENSE). Each game has its own license in its folder.
+
+*Community project, not affiliated with OpenAI or ModRetro.*

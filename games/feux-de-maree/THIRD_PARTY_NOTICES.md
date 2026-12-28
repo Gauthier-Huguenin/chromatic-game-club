@@ -1,8 +1,8 @@
-# Notices de tiers
+# Third-party notices
 
-## Ressources du modèle GB Studio
+## GB Studio template assets
 
-Les ressources natives issues du modèle conservent la notice MIT de Chris Maltby.
+Native assets from the template keep Chris Maltby's MIT notice.
 
 ```text
 MIT License
@@ -28,9 +28,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## Police et interface du modèle Chromatic
+## Chromatic template font and interface
 
-La police Bench Mono, le cadre et le curseur proviennent du projet vierge du plugin ModRetro Chromatic 1.0.35.
+The Bench Mono font, the frame and the cursor come from the blank project of the ModRetro Chromatic plugin 1.0.35.
 
 ```text
 MIT License
@@ -56,9 +56,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## Moteur GBVM inclus dans la ROM
+## GBVM engine included in the ROM
 
-Source du moteur utilisée par GB Studio 4.3.2. [Code source de GBVM](https://github.com/chrismaltby/gbvm/tree/bd6f41cc5e05cbe6601dcc7f8e2db89bed527fe3)
+Engine source used by GB Studio 4.3.2. [GBVM source code](https://github.com/chrismaltby/gbvm/tree/bd6f41cc5e05cbe6601dcc7f8e2db89bed527fe3)
 
 ```text
 MIT License
@@ -84,9 +84,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## Bibliothèque GBDK incluse dans la ROM
+## GBDK library included in the ROM
 
-La bibliothèque GBDK 4.5.0 est liée avec son exception de liaison. [Source GBDK 4.5.0](https://github.com/gbdk-2020/gbdk-2020/tree/4.5.0)
+The GBDK 4.5.0 library is linked under its linking exception. [GBDK 4.5.0 source](https://github.com/gbdk-2020/gbdk-2020/tree/4.5.0)
 
 ```text
 
