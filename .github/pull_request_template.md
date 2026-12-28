@@ -1,11 +1,11 @@
-## Mon jeu
+## My game
 
-**Nom :**
-**En une phrase :**
-**Testé sur :** Chromatic / émulateur
+**Name:**
+**In one sentence:**
+**Tested on:** Chromatic / emulator
 
-## Avant d'envoyer
+## Before submitting
 
-- [ ] Mon dossier est dans `games/` et contient notice, source, ROM, capture et licence
-- [ ] Le contenu est original ou j'ai le droit de le partager
-- [ ] `python3 scripts/check_games.py` passe
+- [ ] My folder is in `games/` with notes, source, ROM, capture and license
+- [ ] The content is original, or I have the right to share it
+- [ ] `python3 scripts/check_games.py` passes

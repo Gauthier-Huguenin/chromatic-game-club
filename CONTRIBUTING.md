@@ -1,21 +1,29 @@
-# Proposer un jeu
+# Contributing a game
 
-1. Fais une copie (fork) du dépôt et crée une branche.
-2. Copie `games/_modele/` vers `games/nom-de-ton-jeu/` (minuscules, chiffres et tirets).
-3. Ajoute :
-   - `README.md` : la notice remplie
-   - `src/` : ton code source
-   - le jeu compilé (`.gbc` ou `.gb`)
-   - `capture.png` ou `capture.gif`
-   - `LICENSE` : la licence de ton jeu (MIT si tu hésites)
-4. Vérifie avec `python3 scripts/check_games.py`.
-5. Ouvre une PR (demande d'ajout), une seule par jeu.
+1. Fork the repository and create a branch.
+2. Run `python3 scripts/new_game.py your-game --author "Your name"`.
+3. Fill in `games/your-game/`:
+   - `README.md`: the game notes, in English
+   - `src/`: your source code
+   - the built game (`.gbc` or `.gb`)
+   - `capture.png` or `capture.gif`
+   - `LICENSE`: created for you as MIT, change it if you want another one
+4. Run `python3 scripts/check_games.py`.
+5. Open one pull request per game.
 
-## Règles
+[Tide Lights](games/feux-de-maree/) is a complete example.
 
-- **Original :** pas de ROM du commerce, ni de personnages, images ou musiques sous droits sans autorisation.
-- **Ton dossier seulement :** une PR de jeu ne modifie pas les autres jeux.
-- **Testé :** précise si tu l'as essayé sur une vraie console ou seulement sur émulateur.
-- **Tout public et bienveillant.**
+## Rules
 
-Après acceptation, ton jeu est ajouté au tableau de la page d'accueil.
+- **Original:** no commercial ROMs, and no characters, art or music you don't have the right to share.
+- **Your folder only:** a game pull request does not change other games.
+- **Honest testing:** say whether you tried it on a real console or only in an emulator.
+- **Family friendly and kind.**
+
+## What is checked
+
+- Every pull request: the folder is complete and the ROM header is valid.
+- GB Studio projects (`src/project.gbsproj`): the game is also rebuilt from source with GB Studio 4.3.2. Other toolchains are not rebuilt yet.
+- A club maintainer reviews every pull request before it is merged.
+
+Once your game is accepted, it is added to the table on the front page.

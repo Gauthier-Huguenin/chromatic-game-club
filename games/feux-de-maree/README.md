@@ -1,44 +1,45 @@
-# Feux de marée
+# Tide Lights (*Feux de marée*)
 
-- **Auteur** · [Le PLOUTOS](https://x.com/leploutos)
-- **Testé sur** · Émulateur Game Boy Color (PyBoy 2.7.0) et simulateur Web du plugin ModRetro Chromatic (Binjgb)
-- **Outils** · GB Studio 4.3.2, GBDK-2020 4.5.0 et Node.js 24.14.0 pour la compilation en ligne de commande. Plugin ModRetro Chromatic 1.0.35 pour l’aperçu Web.
+- **Author:** [Le PLOUTOS](https://x.com/leploutos)
+- **Tested on:** Game Boy Color emulator (PyBoy 2.7.0) and the web simulator of the ModRetro Chromatic plugin (Binjgb). Not yet on a real console.
+- **Tools:** GB Studio 4.3.2, GBDK-2020 4.5.0 and Node.js 24.14.0 for command-line builds. ModRetro Chromatic plugin 1.0.35 for the web preview.
+- **Game language:** French
 
-## Le principe
+## The idea
 
-Le phare s’est éteint. Explore les quais de nuit, récupère les trois feux et rejoins le phare pour guider les bateaux vers le port.
+The lighthouse has gone dark. Explore the docks at night, collect the three lights and reach the lighthouse to guide the boats home.
 
-## Commandes
+## Controls
 
-| Bouton | Action |
+| Button | Action |
 |---|---|
-| Croix directionnelle (flèches dans le simulateur Web) | Se déplacer |
-| A (Z dans le simulateur Web) | Avancer dans les dialogues ou ramasser un feu. Place-toi à côté du feu et tourne-toi vers lui. |
-| Start (Entrée dans le simulateur Web) | Rejouer depuis l’écran de victoire |
+| D-pad (arrow keys in the web simulator) | Move |
+| A (Z in the web simulator) | Advance dialogue or pick up a light. Stand next to it and face it. |
+| Start (Enter in the web simulator) | Play again from the victory screen |
 
-## Compiler
+## Build
 
-### Dans GB Studio
+### In GB Studio
 
-1. Installe [GB Studio 4.3.2](https://github.com/chrismaltby/gb-studio/releases/tag/v4.3.2) et ouvre `src/project.gbsproj`.
-2. Choisis **File → Export As → Export ROM**. Le projet est déjà réglé pour la Game Boy Color.
-3. Récupère la ROM dans `src/build/rom/`. Renomme-la `feux-de-maree.gbc` si tu remplaces la ROM à la racine du dossier du jeu.
+1. Install [GB Studio 4.3.2](https://github.com/chrismaltby/gb-studio/releases/tag/v4.3.2) and open `src/project.gbsproj`.
+2. Choose **File → Export As → Export ROM**. The project is already set to Game Boy Color.
+3. The ROM is in `src/build/rom/`. Rename it to `feux-de-maree.gbc` to replace the one in the game folder.
 
-### En ligne de commande
+### Command line
 
-Les commandes ci-dessous ont servi à recompiler la ROM sur macOS. Utilise la CLI de GB Studio **4.3.2** avec son moteur et ses outils GBDK-2020 **4.5.0**, ainsi que Node.js **24.14.0**. Renseigne `GB_STUDIO_ROOT` avec le dossier de la distribution CLI de GB Studio qui contient `out/cli/gb-studio-cli.js` et ses ressources. Dans une installation du plugin ModRetro Chromatic, `toolchain_doctor` indique le chemin de cette CLI.
+These commands were used to rebuild the ROM on macOS. Use the GB Studio **4.3.2** CLI with its engine, GBDK-2020 **4.5.0** and Node.js **24.14.0**. Set `GB_STUDIO_ROOT` to the folder of the CLI distribution that contains `out/cli/gb-studio-cli.js` and its resources. With the ModRetro Chromatic plugin, `toolchain_doctor` shows that path.
 
-Depuis le dossier `games/feux-de-maree` :
+From `games/feux-de-maree`:
 
 ```sh
-dossier_propre=$(mktemp -d)
-cp -R src "$dossier_propre/src"
-cd "$dossier_propre"
+clean=$(mktemp -d)
+cp -R src "$clean/src"
+cd "$clean"
 export TMPDIR="$(mktemp -d /tmp/feux-gbs.XXXXXX)"
 node "$GB_STUDIO_ROOT/out/cli/gb-studio-cli.js" --version
 node "$GB_STUDIO_ROOT/out/cli/gb-studio-cli.js" make:rom "$PWD/src/project.gbsproj" "$PWD/feux-de-maree.gbc" --verbose
 ```
 
-La commande produit `feux-de-maree.gbc` dans le dossier temporaire. Le code du jeu est éditable dans GB Studio. Les scripts du port, des feux et de la victoire sont dans `src/project/scenes/` et les images dans `src/assets/`.
+This produces `feux-de-maree.gbc` in the temporary folder. Edit the game in GB Studio: the scripts for the harbour, the lights and the victory are in `src/project/scenes/`, the images in `src/assets/`.
 
-Le jeu est sous [licence MIT](LICENSE). Les composants tiers utilisés pour la ROM et l’interface sont crédités dans les [notices](THIRD_PARTY_NOTICES.md).
+The game is [MIT licensed](LICENSE). Third-party parts used in the ROM and interface are credited in the [notices](THIRD_PARTY_NOTICES.md).
