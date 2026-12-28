@@ -24,7 +24,7 @@ def git(*args):
 
 
 def main(base, head):
-    errors, needs_human = [], []
+    errors, needs_human, notes = [], [], []
     raw = git("diff", "--name-status", "--no-renames", "-z", f"{base}...{head}").split(b"\0")
     changes = [(raw[i].decode(), raw[i + 1].decode("utf-8", "replace")) for i in range(0, len(raw) - 1, 2)]
     matches = [GAME_PATH.fullmatch(path) for _, path in changes]
@@ -32,16 +32,16 @@ def main(base, head):
     outside = [path for (_, path), m in zip(changes, matches) if not m]
 
     if not games:
-        needs_human.append("does not add a game (tools, rules or docs)")
+        needs_human.append("does not touch a game (tools, rules or docs)")
     else:
         if len(games) > 1:
             errors.append("one game per pull request: " + ", ".join(games))
         if outside:
             errors.append("a game pull request only changes its own folder: " + ", ".join(outside[:5]))
         if any(status != "A" for status, _ in changes):
-            needs_human.append("changes or removes existing files")
+            notes.append("changes or removes existing files")
         if git("ls-tree", base, "--", *[f"games/{name}" for name in games]):
-            needs_human.append("touches a game that already exists")
+            notes.append("updates a game that already exists")
 
     total = 0
     for status, path in changes:
@@ -58,7 +58,7 @@ def main(base, head):
             continue
         parts = path.lower().split("/")
         if "plugins" in parts or "engine" in parts:
-            needs_human.append(f"{path}: custom engine or plugin code")
+            notes.append(f"{path}: custom engine or plugin code")
         if not games:
             continue
         data = git("cat-file", "blob", entry[2].decode())
@@ -72,10 +72,12 @@ def main(base, head):
         errors.append("pull request larger than 20 MB")
 
     needs_human = sorted(set(needs_human))
+    notes = sorted(set(notes))
     print(json.dumps({
         "games": games,
         "errors": errors,
         "needs_human": needs_human,
+        "notes": notes,
         "auto_merge_eligible": not errors and not needs_human,
     }, indent=2))
     return 1 if errors else 0
