@@ -24,6 +24,8 @@
 
 - Every pull request: the folder is complete and the ROM header is valid.
 - GB Studio projects (`src/project.gbsproj`): the game is also rebuilt from source with GB Studio 4.3.2. Other toolchains are not rebuilt yet.
-- A club maintainer reviews every pull request before it is merged.
+- A game pull request changes only its own folder, with no personal paths, email addresses, secrets or files over 8 MB.
+- The ROM must boot in an emulator and show something.
+- An AI reviewer (an OpenBot agent) reads every pull request. It may merge a new game on its own when every check passes. Changes to existing games, tools or rules, and custom engine or plugin code, wait for a human maintainer.
 
-Once your game is accepted, it is added to the table on the front page.
+Once your game is merged, it is added to the table on the front page automatically, from your notes. Do not edit the table yourself.

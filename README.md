@@ -6,9 +6,11 @@ We build games with Codex for the ModRetro Chromatic and share them. One reposit
 
 ## Games
 
+<!-- games:start -->
 | Game | Author | Description |
 |---|---|---|
-| [Tide Lights (*Feux de marée*)](games/feux-de-maree/) | [Le PLOUTOS](https://x.com/leploutos) | Find three lights on the docks to relight the lighthouse. In French. |
+| [Tide Lights (*Feux de marée*)](games/feux-de-maree/) | [Le PLOUTOS](https://x.com/leploutos) | The lighthouse has gone dark. Explore the docks at night, collect the three lights and reach the lighthouse to guide the boats home. |
+<!-- games:end -->
 
 ## Play
 

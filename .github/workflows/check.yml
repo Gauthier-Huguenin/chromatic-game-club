@@ -37,3 +37,29 @@ jobs:
           path: ~/gb-studio
           key: compiler-${{ hashFiles('scripts/build_games.sh') }}
       - run: scripts/build_games.sh build ~/gb-studio
+  scope:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - run: python3 scripts/check_pr.py "$BASE" HEAD
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+  boot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: pip install pyboy==2.7.0 pillow
+      - run: python3 scripts/boot_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: boot-screenshots
+          path: boot/
+          if-no-files-found: ignore
