@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Chromatic Game Club — Play in Browser</title>
+  <meta name="description" content="Play original Game Boy Color games built with Codex for the ModRetro Chromatic right in your browser.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <h1>Chromatic Game Club</h1>
+      <span class="badge">GBC Web Arcade</span>
+    </div>
+    <nav class="nav-links">
+      <a href="https://github.com/Gauthier-Huguenin/chromatic-game-club#add-your-game" target="_blank" rel="noopener" class="btn btn-accent">+ Add your game (10 min)</a>
+      <a href="https://github.com/Gauthier-Huguenin/chromatic-game-club" target="_blank" rel="noopener" class="btn">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="console-column">
+      <div class="handheld" id="handheld">
+        <div class="bezel">
+          <div class="bezel-top">
+            <span class="power-led" id="power-led"></span>
+            <span class="bezel-label">CHROMATIC GAME CLUB</span>
+            <span class="status-pill" id="status-pill">Ready</span>
+          </div>
+          <div class="screen-wrap" id="screen-wrap">
+            <canvas id="screen" width="160" height="144"></canvas>
+            <div class="screen-overlay" id="screen-overlay">
+              <p>Select a cartridge below to play</p>
+            </div>
+          </div>
+          <div class="toolbar">
+            <button type="button" id="btn-pause" disabled>Pause</button>
+            <button type="button" id="btn-reset" disabled>Reset</button>
+            <button type="button" id="btn-mute" disabled>Sound: On</button>
+            <button type="button" id="btn-clear-save" disabled title="Erase browser battery save for this game">Clear Save</button>
+            <a id="btn-download" class="tool-link" href="#" download style="display:none">Download .gbc</a>
+          </div>
+        </div>
+
+        <div class="controls-pad" aria-label="On-screen Game Boy controls">
+          <div class="dpad">
+            <button type="button" class="pad-btn up" data-key="up" aria-label="Up">▲</button>
+            <button type="button" class="pad-btn left" data-key="left" aria-label="Left">◀</button>
+            <div class="dpad-center"></div>
+            <button type="button" class="pad-btn right" data-key="right" aria-label="Right">▶</button>
+            <button type="button" class="pad-btn down" data-key="down" aria-label="Down">▼</button>
+          </div>
+          <div class="ab-group">
+            <button type="button" class="ab-btn b" data-key="b">B</button>
+            <button type="button" class="ab-btn a" data-key="a">A</button>
+          </div>
+          <div class="meta-group">
+            <button type="button" class="pill-btn" data-key="select">SELECT</button>
+            <button type="button" class="pill-btn" data-key="start">START</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="key-hints">
+        <span><kbd>↑↓←→</kbd> or <kbd>WASD</kbd> Move</span>
+        <span><kbd>Z</kbd> A</span>
+        <span><kbd>X</kbd> B</span>
+        <span><kbd>Enter</kbd> Start</span>
+        <span><kbd>Shift</kbd> / <kbd>P</kbd> Select</span>
+        <span>Gamepad supported</span>
+      </div>
+    </section>
+
+    <section class="info-column">
+      <div class="panel" id="catalog-panel">
+        <div class="panel-head">
+          <h2>Cartridges</h2>
+          <span class="count" id="game-count"></span>
+        </div>
+        <div class="game-grid" id="game-grid"></div>
+      </div>
+
+      <div class="panel" id="details-panel" hidden>
+        <div class="panel-head">
+          <div>
+            <h2 id="detail-title"></h2>
+            <p class="detail-meta" id="detail-meta"></p>
+          </div>
+          <a id="detail-repo" class="btn" href="#" target="_blank" rel="noopener">Source &amp; Notes</a>
+        </div>
+        <p class="detail-summary" id="detail-summary"></p>
+        <div id="detail-controls-wrap" hidden>
+          <h3>Controls</h3>
+          <table class="controls-table">
+            <tbody id="detail-controls"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      Started by <a href="https://x.com/leploutos" target="_blank" rel="noopener">Le PLOUTOS</a> &amp;
+      <a href="https://x.com/tdonadei" target="_blank" rel="noopener">Thomas Donadei</a> ·
+      Powered by <a href="https://github.com/binji/binjgb" target="_blank" rel="noopener">binjgb</a> (MIT) ·
+      Community project, not affiliated with OpenAI or ModRetro.
+    </p>
+  </footer>
+
+  <script src="vendor/binjgb/binjgb.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

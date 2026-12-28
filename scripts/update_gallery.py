@@ -6,6 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 START, END = "<!-- games:start -->", "<!-- games:end -->"
+ARCADE_URL = "https://gauthier-huguenin.github.io/chromatic-game-club/"
 
 
 def clean(text):
@@ -22,14 +23,15 @@ def row(folder):
     summary = clean(idea.group(1)) if idea else ""
     if len(summary) > 160:
         summary = summary[:157].rsplit(" ", 1)[0] + "..."
-    return f"| [{name}](games/{folder.name}/) | {clean(author.group(1)) if author else ''} | {summary} |"
+    play_link = f"[Play]({ARCADE_URL}#{folder.name})"
+    return f"| [{name}](games/{folder.name}/) | {play_link} | {clean(author.group(1)) if author else ''} | {summary} |"
 
 
 def main():
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
     folders = sorted(p for p in (ROOT / "games").iterdir() if p.name != "_template" and (p / "README.md").is_file())
-    table = "\n".join(["| Game | Author | Description |", "|---|---|---|", *map(row, folders)])
+    table = "\n".join(["| Game | Play | Author | Description |", "|---|---|---|---|", *map(row, folders)])
     head, rest = text.split(START, 1)
     updated = f"{head}{START}\n{table}\n{END}{rest.split(END, 1)[1]}"
     if "--check" in sys.argv:
