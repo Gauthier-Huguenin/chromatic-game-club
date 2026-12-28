@@ -10,6 +10,7 @@ We build games with Codex for the ModRetro Chromatic and share them. One reposit
 | Game | Author | Description |
 |---|---|---|
 | [Tide Lights (*Feux de marée*)](games/feux-de-maree/) | [Le PLOUTOS](https://x.com/leploutos) | The lighthouse has gone dark. Explore the docks at night, collect the three lights and reach the lighthouse to guide the boats home. |
+| [Ring Riot](games/ring-riot/) | [Thomas Donadei](https://x.com/tdonadei) | A storm tore the roof off Harbor Gym. Box your way past eight rivals and win the Crown Circuit purse to save the gym where Coach Jo taught you to fight. |
 <!-- games:end -->
 
 ## Play
