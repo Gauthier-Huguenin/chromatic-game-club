@@ -1,0 +1,5 @@
+# Keep the generated tile banks available to GB Studio and collapse their diffs on GitHub.
+plugins/ring-riot/engine/src/rr_*.c linguist-generated=true
+plugins/ring-riot/engine/include/riot_art.h linguist-generated=true
+*.png binary
+*.gif binary
