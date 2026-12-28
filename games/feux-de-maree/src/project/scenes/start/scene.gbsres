@@ -1,0 +1,35 @@
+{
+  "_resourceType": "scene",
+  "id": "12f07015-0a42-504a-8d39-3f689e13ad3a",
+  "_index": 0,
+  "type": "TOPDOWN",
+  "name": "Port de nuit",
+  "symbol": "scene_start",
+  "x": 0,
+  "y": 0,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "1e5f9d6a-bdbc-43e6-8c34-22f5bb5dea05",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "LE PHARE EST\nETEINT !",
+          "PRENDS LES 3 FEUX\nAVEC A, PUIS VA\nAU PHARE."
+        ],
+        "avatarId": ""
+      },
+      "id": "19b434a8-f667-5bf4-ad0c-3978cdc7b8da"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "0f58+004+0f10+004+0fa+0010+0f4+0010+0f4+002+0f5+002+0f5+002+0f4+005+0f2+002+0f3+004+0f7+002+0f2+002+0f2+002+0fa+002+0f2+002+0f2+002+0f7+005+0f2+006+0f7+005+0f2+002+0f2+006+0f6+006+0f6+002+0f6+006+0f2+006+0f9+003+0f2+006+0f15+"
+}

@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "default-bg-5",
+  "name": "Aube",
+  "colors": [
+    "FFBC83",
+    "AB6E76",
+    "39486A",
+    "101D39"
+  ],
+  "defaultName": "Default BG 5",
+  "defaultColors": [
+    "F8F8B8",
+    "90C8C8",
+    "486878",
+    "082048"
+  ]
+}

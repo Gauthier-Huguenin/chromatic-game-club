@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "e9accaad-4cc8-5a29-9605-38496d801996",
+  "name": "phare-allume",
+  "symbol": "bg_phare_allume",
+  "tileColors": "0328+0444+054+0410+054+0410+054+0410+054+046c+0350+",
+  "filename": "phare-allume.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

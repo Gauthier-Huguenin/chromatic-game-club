@@ -1,0 +1,64 @@
+{
+  "_resourceType": "trigger",
+  "id": "a7c50e76-20d8-5dc6-9efb-daa62b98e911",
+  "_index": 0,
+  "symbol": "trigger_entree_du_phare",
+  "prefabId": "",
+  "name": "Entrée du phare",
+  "x": 9,
+  "y": 5,
+  "width": 2,
+  "height": 1,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "0"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "ef5634f9-87e7-5b79-9b0e-436a1ff24649",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 10
+              },
+              "direction": "up",
+              "fadeSpeed": "2"
+            }
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "IL FAUT 3 FEUX\nPOUR RALLUMER\nLE PHARE."
+              ],
+              "avatarId": ""
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "leaveScript": []
+}
